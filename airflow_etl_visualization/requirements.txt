@@ -1,0 +1,6 @@
+apache-airflow==2.6.3
+pandas
+sqlalchemy
+psycopg2-binary
+streamlit
+plotly
